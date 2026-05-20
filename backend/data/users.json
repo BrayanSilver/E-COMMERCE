@@ -1,0 +1,16 @@
+[
+  {
+    "id": "u1",
+    "name": "Admin Shop",
+    "email": "admin@shop.com",
+    "password": "$2a$10$2YMzulQQ9uVboCqoBQk.Y.rTYHWMsFqPBHA4GHxz/CsP53jz3cNTG",
+    "role": "admin"
+  },
+  {
+    "id": "u2",
+    "name": "Cliente Demo",
+    "email": "user@shop.com",
+    "password": "$2a$10$G/0oOwg4XBVuAlVZVrRILed5N4g2aoerzeGanV3IUmYkchMwLMgE2",
+    "role": "user"
+  }
+]

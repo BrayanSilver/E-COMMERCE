@@ -1,0 +1,27 @@
+[
+  {
+    "id": "14d89ed1-0412-4e34-be08-9e222754613a",
+    "userId": "u2",
+    "userName": "Cliente Demo",
+    "items": [
+      {
+        "productId": "p2",
+        "name": "Smartwatch Fit",
+        "price": 449,
+        "quantity": 1
+      },
+      {
+        "productId": "p3",
+        "name": "Teclado Mecânico RGB",
+        "price": 389.5,
+        "quantity": 1
+      }
+    ],
+    "total": 838.5,
+    "status": "paid",
+    "paymentMethod": "pix",
+    "paymentId": "pay_759df09d",
+    "shippingAddress": "ASFSADFsefrasefdasdfasdfasfads",
+    "createdAt": "2026-05-19T20:54:33.740Z"
+  }
+]

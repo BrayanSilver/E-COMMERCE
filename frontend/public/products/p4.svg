@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c2d12"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g)"/>
+  <ellipse cx="300" cy="300" rx="90" ry="130" fill="#9a3412" stroke="#fb923c" stroke-width="4"/>
+  <rect x="270" y="200" width="60" height="80" rx="30" fill="#c2410c"/>
+  <text x="300" y="520" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="22" font-weight="600">Mouse Gamer</text>
+</svg>

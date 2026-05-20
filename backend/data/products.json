@@ -1,0 +1,56 @@
+[
+  {
+    "id": "p1",
+    "name": "Fone Bluetooth Pro",
+    "description": "Cancelamento de ruído ativo, 30h de bateria e som premium.",
+    "price": 299.9,
+    "stock": 24,
+    "category": "Áudio",
+    "image": "/products/p1.svg"
+  },
+  {
+    "id": "p2",
+    "name": "Smartwatch Fit",
+    "description": "Monitor cardíaco, GPS e resistência à água IP68.",
+    "price": 449,
+    "stock": 14,
+    "category": "Wearables",
+    "image": "/products/p2.svg"
+  },
+  {
+    "id": "p3",
+    "name": "Teclado Mecânico RGB",
+    "description": "Switches hot-swap, layout ABNT2 e iluminação personalizável.",
+    "price": 389.5,
+    "stock": 7,
+    "category": "Periféricos",
+    "image": "/products/p3.svg"
+  },
+  {
+    "id": "p4",
+    "name": "Mouse Gamer Ultra",
+    "description": "26.000 DPI, sensor óptico e design ergonômico.",
+    "price": 219.9,
+    "stock": 32,
+    "category": "Periféricos",
+    "image": "/products/p4.svg"
+  },
+  {
+    "id": "p5",
+    "name": "Monitor 27\" 144Hz",
+    "description": "Painel IPS, 1ms de resposta e suporte VESA.",
+    "price": 1299,
+    "stock": 5,
+    "category": "Monitores",
+    "image": "/products/p5.svg"
+  },
+  {
+    "id": "p6",
+    "name": "Webcam Full HD",
+    "description": "1080p 60fps, microfone embutido e ajuste automático de luz.",
+    "price": 179,
+    "stock": 18,
+    "category": "Acessórios",
+    "image": "/products/p6.svg"
+  }
+]
