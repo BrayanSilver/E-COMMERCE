@@ -1,111 +1,124 @@
-# TechShop — E-commerce Demo
+<div align="center">
 
-Loja online completa com catálogo, carrinho, autenticação JWT, checkout simulado, controle de estoque e painel administrativo. Full-stack com **React, Next.js, NestJS** e persistência em JSON.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:0F172A&height=180&section=header&text=TechShop&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Brayan%20R.%20Silveira&descAlignY=55&descSize=16" width="100%"/>
 
-![Loja — catálogo com busca e filtros por categoria](fotosProjeto/1.png)
+### E-commerce · JWT · Cart · Admin
 
-## Sobre o projeto
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-O **TechShop** demonstra um fluxo de e-commerce de ponta a ponta: navegação no catálogo, carrinho autenticado, pagamentos fake (PIX, cartão e boleto), baixa automática de estoque e área admin para CRUD de produtos e upload de imagens.
+<br/>
 
-## Funcionalidades
+[![Portfolio](https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://brayansilver.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BrayanSilver)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brayan-r-silveira-b80636150/)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brayansilver.teen@gmail.com)
+![Last Commit](https://img.shields.io/github/last-commit/BrayanSilver/E-COMMERCE?style=for-the-badge&color=06B6D4&labelColor=000000)
+![Stars](https://img.shields.io/github/stars/BrayanSilver/E-COMMERCE?style=for-the-badge&color=06B6D4&labelColor=000000)
+![Top Language](https://img.shields.io/github/languages/top/BrayanSilver/E-COMMERCE?style=for-the-badge&labelColor=000000)
 
-- Catálogo com busca e filtro por categoria
-- Carrinho de compras (usuário autenticado)
-- Login, cadastro e perfil do cliente
-- Checkout simulado (PIX, cartão, boleto)
-- Controle de estoque após confirmação do pedido
-- Painel admin — produtos, estoque, pedidos e upload de imagens
-- Regra de negócio: cartão recusa pedidos acima de **R$ 5.000**
+</div>
 
-## Contas demo
+---
+
+## 📌 Sobre
+
+Loja online completa: catálogo, carrinho, autenticação JWT, checkout simulado, estoque e painel admin. Persistência em JSON + uploads.
+
+## 📊 Status cards
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BrayanSilver&repo=E-COMMERCE&theme=tokyonight&hide_border=true" height="140" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrayanSilver&layout=compact&theme=tokyonight&hide_border=true&repos=E-COMMERCE" height="140" />
+</div>
+
+## 🎬 Demo animada
+
+<div align="center">
+
+![Demo TechShop](fotosProjeto/demo.gif)
+
+</div>
+
+> Slideshow gerado a partir das capturas em `fotosProjeto/`. Para um GIF de tela real (5–8s), grave com ScreenToGif / Gifski e substitua este arquivo.
+
+
+## 🔄 Arquitetura / fluxo
+
+```mermaid
+flowchart LR
+  Client([Cliente]) --> FE[Next.js :3000]
+  FE --> API[NestJS :3001]
+  API --> Auth[JWT Auth]
+  API --> Shop[Products / Cart / Orders]
+  API --> Admin[Admin + Upload]
+  Shop --> JSON[(JSON + uploads)]
+```
+
+## ✨ Funcionalidades
+
+Catálogo com filtros · Carrinho autenticado · Checkout PIX/cartão/boleto · Estoque · Painel admin
+
+
+## ▶️ Como rodar
+
+```bash
+cd backend && npm install && npm run start:dev   # :3001
+cd frontend && npm install && npm run dev        # :3000
+```
 
 | E-mail | Senha | Papel |
 |--------|-------|-------|
 | `admin@shop.com` | `admin123` | Admin |
 | `user@shop.com` | `user123` | Cliente |
 
-## Stack
 
-| Camada | Tecnologias |
-|--------|-------------|
-| Frontend | React 19, Next.js 15, TypeScript, Tailwind CSS |
-| Backend | Node.js, NestJS, Express, Passport JWT, Multer |
-| Dados | JSON em `backend/data/` |
-| Uploads | `backend/uploads/` |
+## 🖼️ Galeria
 
-## Como rodar
+### Tela 1
+![Tela 1](fotosProjeto/1.png)
 
-### 1. Backend (porta **3001**)
+### Tela 2
+![Tela 2](fotosProjeto/2.png)
 
-```bash
-cd backend
-npm install
-npm run start:dev
-```
+### Tela 3
+![Tela 3](fotosProjeto/3.png)
 
-### 2. Frontend (porta **3000**)
+### Tela 4
+![Tela 4](fotosProjeto/4.png)
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
+### Tela 5
+![Tela 5](fotosProjeto/5.png)
 
-Abra [http://localhost:3000](http://localhost:3000).
+### Tela 6
+![Tela 6](fotosProjeto/6.png)
 
-## API principal
+### Tela 7
+![Tela 7](fotosProjeto/7.png)
 
-| Método | Rota | Descrição |
-|--------|------|-----------|
-| POST | `/auth/login`, `/auth/register` | Autenticação |
-| GET | `/auth/me` | Usuário logado |
-| GET/POST/PATCH/DELETE | `/products` | CRUD de produtos (admin) |
-| GET/POST/PATCH/DELETE | `/cart/*` | Carrinho (autenticado) |
-| POST | `/orders/checkout` | Finalizar compra |
-| GET | `/orders` | Histórico de pedidos |
-| POST | `/upload/image` | Upload de imagem (admin) |
+### Tela 8
+![Tela 8](fotosProjeto/8.png)
 
-Arquivos estáticos em `/uploads/*`.
+### Tela 9
+![Tela 9](fotosProjeto/9.png)
 
-## Estrutura
+### Tela 10
+![Tela 10](fotosProjeto/10.png)
 
-```
-E-commerce/
-├── fotosProjeto/     # Capturas de tela
-├── backend/          # API NestJS
-├── frontend/         # App Next.js
-└── README.md
-```
 
-## Galeria
+---
 
-### Loja (catálogo)
-![Página da loja com hero, busca e grid de produtos](fotosProjeto/1.png)
+<div align="center">
 
-### Catálogo e produtos
-![Listagem e detalhes de produtos](fotosProjeto/2.png)
+**Brayan R. Silveira** · Full Stack Developer
 
-### Carrinho
-![Carrinho de compras](fotosProjeto/3.png)
+[Portfolio](https://brayansilver.github.io) · [GitHub](https://github.com/BrayanSilver) · [LinkedIn](https://www.linkedin.com/in/brayan-r-silveira-b80636150/)
 
-### Autenticação
-![Login e cadastro](fotosProjeto/4.png)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:06B6D4&height=100&section=footer" width="100%"/>
 
-### Checkout
-![Fluxo de checkout simulado](fotosProjeto/5.png)
-
-### Pedidos
-![Histórico e confirmação de pedidos](fotosProjeto/6.png)
-
-### Perfil
-![Área do cliente](fotosProjeto/7.png)
-
-### Painel admin
-![Dashboard administrativo](fotosProjeto/8.png)
-
-### Gestão de produtos
-![CRUD e estoque no admin](fotosProjeto/9.png)
-
-### Upload e pedidos (admin)
-![Upload de imagens e gestão de pedidos](fotosProjeto/10.png)
+</div>
